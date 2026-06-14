@@ -30,9 +30,9 @@
 
 <hr>
 <h2>Conexão com o Sistema de Dois Finais</h2>
-<p>Os lírios coletados ao longo das fases não têm impacto narrativo direto nos sonhos, mas determinam o desfecho final: quem completa o buquê vê o <strong>Final Verdadeiro</strong>; quem não completa, o <strong>Final Trágico</strong>. Veja mais em <a href="https://claude.ai/chat/Game-Design">Game Design</a>.</p>
+<p>Os lírios coletados ao longo das fases não têm impacto narrativo direto nos sonhos, mas determinam o desfecho final: quem completa o buquê vê o <strong>Final Verdadeiro</strong>; quem não completa, o <strong>Final Trágico</strong>. Veja mais em [[Game-Design]].</p>
 <hr>
-<p><em>← <a href="https://claude.ai/chat/Inimigos">Inimigos</a> · <a href="https://claude.ai/chat/Arquitetura">Arquitetura →</a></em></p></body></html><!--EndFragment-->
+
 </body>
 </html># Sonhos e Checkpoints
 
@@ -78,8 +78,4 @@ Esta é a mecânica que conecta gameplay e narrativa. O movimento é interrompid
 
 ## Conexão com o Sistema de Dois Finais
 
-Os lírios coletados ao longo das fases não têm impacto narrativo direto nos sonhos, mas determinam o desfecho final: quem completa o buquê vê o **Final Verdadeiro**; quem não completa, o **Final Trágico**. Veja mais em [[Game Design](https://claude.ai/chat/Game-Design)](Game-Design).
-
----
-
-*← [[Inimigos](https://claude.ai/chat/Inimigos)](Inimigos) · [[Arquitetura →](https://claude.ai/chat/Arquitetura)](Arquitetura)*
+Os lírios coletados ao longo das fases não têm impacto narrativo direto nos sonhos, mas determinam o desfecho final: quem completa o buquê vê o **Final Verdadeiro**; quem não completa, o **Final Trágico**. Veja mais em [[Game-Design]].
