@@ -58,7 +58,7 @@ O `CheckpointSystem` emite um signal ao ser ativado. O `AudioManager` e o `UIMan
 
 ## Diagrama de Dependências
 
-![Diagrama de Arquitetura](../Docs/arch_diagram.png)
+![arch_diagram](https://github.com/user-attachments/assets/2f563ed1-dcf0-47a6-8d25-e934adafa743)
 
 *Linha sólida = chamada direta. Linha tracejada = signal (Observer do Godot).*
 
