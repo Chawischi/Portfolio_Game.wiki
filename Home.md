@@ -11,14 +11,14 @@
 
 Página | Conteúdo
 -- | --
-Game Design | Elevator pitch, personagens e sistema de dois finais
-Mecânicas | Habilidades de movimentação e mockups
-Fases | Estrutura das 5 fases e wireframes de level design
-Inimigos | Inimigos, regras de colisão e obstáculos
-Sonhos e Checkpoints | Sistema narrativo dos checkpoints
-Arquitetura | Sistemas do jogo, FSM e diagrama de dependências
-Decisões | Registro de decisões importantes ao longo do projeto
-Setup | Como clonar e rodar o projeto no Godot
+[[Game Design]] | Elevator pitch, personagens e sistema de dois finais
+[[Mecanicas]] | Habilidades de movimentação e mockups
+[[Fases]] | Estrutura das 5 fases e wireframes de level design
+[[Inimigos]] | Inimigos, regras de colisão e obstáculos
+[[Sonhos-e-Checkpoints]] | Sistema narrativo dos checkpoints
+[[Arquitetura]] | Sistemas do jogo, FSM e diagrama de dependências
+[[Decisoes]] | Registro de decisões importantes ao longo do projeto
+[[Setup]] | Como clonar e rodar o projeto no Godot
 
 
 <hr>
@@ -42,14 +42,14 @@ Como o caminho oficial está bloqueado, Eugene terá que ir por dentro — por u
 
 | Página | Conteúdo |
 |---|---|
-| [[Game Design](https://claude.ai/chat/Game-Design)](Game-Design) | Elevator pitch, personagens e sistema de dois finais |
-| [[Mecânicas](https://claude.ai/chat/Mecanicas)](Mecanicas) | Habilidades de movimentação e mockups |
-| [[Fases](https://claude.ai/chat/Fases)](Fases) | Estrutura das 5 fases e wireframes de level design |
-| [[Inimigos](https://claude.ai/chat/Inimigos)](Inimigos) | Inimigos, regras de colisão e obstáculos |
-| [[Sonhos e Checkpoints](https://claude.ai/chat/Sonhos-e-Checkpoints)](Sonhos-e-Checkpoints) | Sistema narrativo dos checkpoints |
-| [[Arquitetura](https://claude.ai/chat/Arquitetura)](Arquitetura) | Sistemas do jogo, FSM e diagrama de dependências |
-| [[Decisões](https://claude.ai/chat/Decisoes)](Decisoes) | Registro de decisões importantes ao longo do projeto |
-| [[Setup](https://claude.ai/chat/Setup)](Setup) | Como clonar e rodar o projeto no Godot |
+| [[Game Design]] | Elevator pitch, personagens e sistema de dois finais |
+| [[Mecanicas]] | Habilidades de movimentação e mockups |
+| [[Fases]] | Estrutura das 5 fases e wireframes de level design |
+| [[Inimigos]] | Inimigos, regras de colisão e obstáculos |
+| [[Sonhos-e-Checkpoints]] | Sistema narrativo dos checkpoints |
+| [[Arquitetura]] | Sistemas do jogo, FSM e diagrama de dependências |
+| [[Decisoes]] | Registro de decisões importantes ao longo do projeto |
+| [[Setup]] | Como clonar e rodar o projeto no Godot |
 
 ---
 
@@ -64,3 +64,10 @@ Como o caminho oficial está bloqueado, Eugene terá que ir por dentro — por u
 | **Controles** | Teclado |
 | **Status** | Prototipagem |
 | **Repositório** | [[github.com/Chawischi/Portfolio_Game](https://github.com/Chawischi/Portfolio_Game)](https://github.com/Chawischi/Portfolio_Game) |
+
+---
+
+## Links rápidos
+
+- 📄 [[GDD completo (Docs/)](https://github.com/Chawischi/Portfolio_Game/tree/main/Docs)](https://github.com/Chawischi/Portfolio_Game/tree/main/Docs)
+- 🎮 Build jogável — a preencher
