@@ -64,10 +64,3 @@ Como o caminho oficial está bloqueado, Eugene terá que ir por dentro — por u
 | **Controles** | Teclado |
 | **Status** | Prototipagem |
 | **Repositório** | [[github.com/Chawischi/Portfolio_Game](https://github.com/Chawischi/Portfolio_Game)](https://github.com/Chawischi/Portfolio_Game) |
-
----
-
-## Links rápidos
-
-- 📄 [[GDD completo (Docs/)](https://github.com/Chawischi/Portfolio_Game/tree/main/Docs)](https://github.com/Chawischi/Portfolio_Game/tree/main/Docs)
-- 🎮 Build jogável — a preencher
