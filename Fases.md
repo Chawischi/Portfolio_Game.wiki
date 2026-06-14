@@ -15,7 +15,6 @@ Parte 3 | Entrada na caverna. Ambiente escurece. Desafio de plataforma sem inimi
 
 
 <hr>
-<p><em>← <a href="https://claude.ai/chat/Mecanicas">Mecânicas</a> · <a href="https://claude.ai/chat/Inimigos">Inimigos →</a></em></p></body></html><!--EndFragment-->
 </body>
 </html># Fases
 
@@ -92,7 +91,3 @@ O jogo possui 5 fases, representando trechos progressivos da escalada de Eugene.
 | Parte 2 | Igual à Parte 1, dificuldade aumentada. A luz continua crescendo. |
 | Parte 3 | Na saída da caverna, um enxame de morcegos aparece de surpresa — susto final, mas o céu aberto já é visível ao fundo. |
 | Parte 4 *(Cena Final)* | Eugene chega ao topo. O desfecho é determinado pelos lírios coletados: **Final Verdadeiro** (ritual completo) ou **Final Trágico** (ataque do coração antes do ritual). |
-
----
-
-*← [[Mecânicas](https://claude.ai/chat/Mecanicas)](Mecanicas) · [[Inimigos →](https://claude.ai/chat/Inimigos)](Inimigos)*
