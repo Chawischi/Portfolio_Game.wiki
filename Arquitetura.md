@@ -18,7 +18,7 @@ AudioManager | Autoload | Reprodução e mistura de músicas e efeitos sonoros
 
 
 <hr>
-<p><em>← <a href="https://claude.ai/chat/Sonhos-e-Checkpoints">Sonhos e Checkpoints</a> · <a href="https://claude.ai/chat/Decisoes">Decisões →</a></em></p></body></html><!--EndFragment-->
+
 </body>
 </html># Arquitetura de Software
 
@@ -74,7 +74,3 @@ O `CheckpointSystem` emite um signal ao ser ativado. O `AudioManager` e o `UIMan
 | Arte / Sprites | Aseprite (pixel art) |
 | Áudio | Audacity / assets livres de royalties |
 | Build Web | Exportação WebGL do Godot → itch.io |
-
----
-
-*← [[Sonhos e Checkpoints](https://claude.ai/chat/Sonhos-e-Checkpoints)](Sonhos-e-Checkpoints) · [[Decisões →](https://claude.ai/chat/Decisoes)](Decisoes)*
