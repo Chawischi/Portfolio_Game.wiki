@@ -40,25 +40,23 @@ Todas as habilidades estão disponíveis desde o início do jogo. O level design
 
 ## Mockups das Mecânicas
 
-> As imagens abaixo ilustram o comportamento esperado de cada mecânica.
-
 ### Andar
-![Mockup — Mecânica de andar](../Docs/mockup_andar.png)
+![Mockup de Mecânica de andar](https://github.com/user-attachments/assets/6ea9627d-c101-4f3a-b059-066fa60b57be)
 
 ### Pulo
-![Mockup — Mecânica de pulo](../Docs/mockup_pulo.png)
+![Mockup de Mecânica de pulo](https://github.com/user-attachments/assets/eba0fdc3-3983-4de7-ae82-c294b752d013)
 
 ### Pulo duplo
-![Mockup — Mecânica de pulo duplo](../Docs/mockup_pulo_duplo.png)
+![Mockup de Mecânica de pulo duplo](https://github.com/user-attachments/assets/026e3c85-4339-4ea3-96d2-3867a73ee955)
 
 ### Dash
-![Mockup — Mecânica de dash](../Docs/mockup_dash.png)
+![Mockup de Mecânica de dash](https://github.com/user-attachments/assets/d8fffd32-e05a-472c-9430-762663d4359f)
 
 ### Escalar
-![Mockup — Mecânica de escalar](../Docs/mockup_escalar.png)
+![Mockup de Mecânica de escalar](https://github.com/user-attachments/assets/6dd31a5c-7f5b-4193-8075-3d343bfa5471)
 
 ### Wall jump
-![Mockup — Mecânica de wall jump](../Docs/mockup_walljump.png)
+![Mockup de Mecânica de wall-jump](https://github.com/user-attachments/assets/171caa12-c121-438d-b966-d0c64e30e4c3)
 
 ---
 
