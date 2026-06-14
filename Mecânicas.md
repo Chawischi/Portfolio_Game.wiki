@@ -18,7 +18,7 @@ Escalada | Agarrar e subir superfícies verticais. Possui limite de resistência
 <h2>Câmera</h2>
 <p>Lateral 2D com scroll automático suave seguindo o personagem. Pequenos offsets verticais antecipam plataformas acima. A tela escurece suavemente ao ativar um checkpoint pela primeira vez.</p>
 <hr>
-<p><em>← <a href="https://claude.ai/chat/Home">Home</a> · <a href="https://claude.ai/chat/Fases">Fases →</a></em></p></body></html><!--EndFragment-->
+
 </body>
 </html># Mecânicas
 
@@ -76,7 +76,3 @@ Todas as habilidades estão disponíveis desde o início do jogo. O level design
 ## Câmera
 
 Lateral 2D com scroll automático suave seguindo o personagem. Pequenos offsets verticais antecipam plataformas acima. A tela escurece suavemente ao ativar um checkpoint pela primeira vez.
-
----
-
-*← [[Home](https://claude.ai/chat/Home)](Home) · [[Fases →](https://claude.ai/chat/Fases)](Fases)*
