@@ -32,7 +32,7 @@ Estalagmite instável | 3, 4, 5 | Estática no teto; vibra ao jogador se aproxim
 <p>O sonho de Liliana <strong>não se repete</strong> no respawn. Ele só é exibido na primeira ativação de cada checkpoint.</p>
 </blockquote>
 <hr>
-<p><em>← <a href="https://claude.ai/chat/Fases">Fases</a> · <a href="https://claude.ai/chat/Sonhos-e-Checkpoints">Sonhos e Checkpoints →</a></em></p></body></html><!--EndFragment-->
+
 </body>
 </html># Inimigos e Obstáculos
 
@@ -69,7 +69,3 @@ Estalagmite instável | 3, 4, 5 | Estática no teto; vibra ao jogador se aproxim
 Ao entrar em contato com um inimigo ou cair em um abismo, Eugene é reposicionado imediatamente no último checkpoint ativado. O respawn é silencioso e sem telas intermediárias — apenas uma tela preta simples, possivelmente com um símbolo visual, e o jogo retoma automaticamente.
 
 > O sonho de Liliana **não se repete** no respawn. Ele só é exibido na primeira ativação de cada checkpoint.
-
----
-
-*← [[Fases](https://claude.ai/chat/Fases)](Fases) · [[Sonhos e Checkpoints →](https://claude.ai/chat/Sonhos-e-Checkpoints)](Sonhos-e-Checkpoints)*
