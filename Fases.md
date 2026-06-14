@@ -4,11 +4,11 @@
 <p>O jogo possui 5 fases, representando trechos progressivos da escalada de Eugene. Cada fase segue a estrutura <strong>mostrar → misturar → desafiar</strong>, inspirada no design da Nintendo para Mario: a Parte 1 apresenta a mecânica principal, a Parte 2 mistura ou aumenta a dificuldade, e a Parte 3 traz o desafio consolidado. Plataformas estão presentes em todas as fases como mecânica base.</p>
 <hr>
 <h2>Wireframe de Level Design</h2>
-<p><img src="https://claude.ai/Docs/wireframe_level.png" alt="Wireframe de Level Design"></p>
+<p><img src="https://github.com/user-attachments/assets/ba65cb95-a63e-47c9-bdfa-bc1521ceacb5" alt="Level design"></p>
 <p><em>Elementos presentes nas fases de caverna: plataformas, estalagmites, estalactites, zonas de morte e possibilidades de movimento.</em></p>
 <hr>
 <h2>Layout — Zona 1 (Fase 1)</h2>
-<p><img src="https://claude.ai/Docs/layout_zona1.png" alt="Layout Zona 1"></p>
+<p><img src="https://github.com/user-attachments/assets/caf47c73-be4d-46f4-b21c-40a685f94c47" alt="Layout level 1"></p>
 <p><em>Introdução progressiva das mecânicas ao longo da Fase 1.</em></p>
 <hr>
 <h2>Fase 1 — Base da montanha</h2>
@@ -32,7 +32,7 @@ O jogo possui 5 fases, representando trechos progressivos da escalada de Eugene.
 
 ## Wireframe de Level Design
 
-![Wireframe de Level Design](../Docs/wireframe_level.png)
+![Level design](https://github.com/user-attachments/assets/ba65cb95-a63e-47c9-bdfa-bc1521ceacb5)
 
 *Elementos presentes nas fases de caverna: plataformas, estalagmites, estalactites, zonas de morte e possibilidades de movimento.*
 
@@ -40,7 +40,7 @@ O jogo possui 5 fases, representando trechos progressivos da escalada de Eugene.
 
 ## Layout — Zona 1 (Fase 1)
 
-![Layout Zona 1](../Docs/layout_zona1.png)
+![Layout level 1](https://github.com/user-attachments/assets/caf47c73-be4d-46f4-b21c-40a685f94c47)
 
 *Introdução progressiva das mecânicas ao longo da Fase 1.*
 
