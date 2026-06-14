@@ -81,5 +81,3 @@ As configurações abaixo já estão definidas no `project.godot` e não precisa
 | Stretch Aspect | keep |
 | Snap 2D Transforms | Ativo |
 | Snap 2D Vertices | Ativo |
-
-*← [[Decisões](https://claude.ai/chat/Decisoes)](Decisoes) · [[Home](https://claude.ai/chat/Home)](Home)*
