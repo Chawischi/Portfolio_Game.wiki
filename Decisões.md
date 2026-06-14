@@ -26,7 +26,6 @@ Junho/2026 | Game over sem botões — retorno automático ao checkpoint | Mant�
 
 
 <hr>
-<p><em>← <a href="https://claude.ai/chat/Arquitetura">Arquitetura</a> · <a href="https://claude.ai/chat/Setup">Setup →</a></em></p></body></html><!--EndFragment-->
 </body>
 </html># Decisões Importantes
 
@@ -53,7 +52,3 @@ Registro das principais decisões tomadas ao longo do projeto, com data e justif
 | Junho/2026 | `PlayerController` implementado como FSM | Controle rigoroso das transições de estado; evita comportamentos indefinidos em combinações de entrada |
 | Junho/2026 | `EndingManager` como sistema isolado | Separa a lógica de desfecho do resto do jogo; facilita teste e manutenção |
 | Junho/2026 | Game over sem botões — retorno automático ao checkpoint | Mantém o ritmo sem interrupção desnecessária; o jogador sai do jogo apenas pelo menu de pausa |
-
----
-
-*← [[Arquitetura](https://claude.ai/chat/Arquitetura)](Arquitetura) · [[Setup →](https://claude.ai/chat/Setup)](Setup)*
