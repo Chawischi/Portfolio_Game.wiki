@@ -86,6 +86,3 @@ A paleta muda conforme Eugene avança pela montanha, reforçando o tom narrativo
  
 ![wireframe](https://github.com/user-attachments/assets/0f26a289-6896-4fc0-b050-fc4cba5ee644)
  
----
- 
-*← [Home](Home) · [Mecânicas →](Mecanicas)*
