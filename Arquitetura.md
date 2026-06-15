@@ -19,27 +19,6 @@ AudioManager | Autoload | Reprodução e mistura de músicas e efeitos sonoros
 
 <hr>
 
-</body>
-</html># Arquitetura de Software
-
-O projeto é estruturado em **Godot 4** com **GDScript**, seguindo separação de responsabilidades por scripts e Autoloads para sistemas globais.
-
----
-
-## Sistemas
-
-| Sistema | Tipo | Responsabilidades |
-|---|---|---|
-| `GameManager` | Autoload | Estado global do jogo, transições de cena, progresso e contagem de lírios coletados |
-| `PlayerController` | Script (FSM) | Input, física e animações de Eugene. Implementado como **Máquina de Estados Finitos (FSM)** para controle rigoroso das transições de estado |
-| `EnemyBase` | Script (base) | Classe base para inimigos. Morcego e Estalagmite herdam desta classe |
-| `CheckpointSystem` | Script | Ativação de checkpoints, disparo dos sonhos na primeira visita e controle de respawn silencioso |
-| `FlowerSystem` | Script | Coleta de lírios, álbum de memórias e verificação da condição para o Final Verdadeiro |
-| `EndingManager` | Script | Verificação do buquê completo ao atingir o cume e disparo do final correto (Verdadeiro ou Trágico) |
-| `UIManager` | Script | HUD, menus, álbum de memórias e transições de tela |
-| `AudioManager` | Autoload | Reprodução e mistura de músicas e efeitos sonoros |
-
----
 
 ## Padrões de Projeto Aplicados
 
