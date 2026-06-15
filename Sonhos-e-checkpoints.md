@@ -14,10 +14,6 @@
 <p>Esta regra é essencial para preservar o ritmo ágil da gameplay. Morrer repetidas vezes em uma mesma fase não força o jogador a rever o mesmo diálogo.</p>
 </blockquote>
 <hr>
-<h2>Falas por Checkpoint</h2>
-<blockquote>
-<p>As frases não são citações acadêmicas — são Eugene lembrando, do jeito dele, de algo que Liliana dizia. Tom leve, afetivo, às vezes com humor involuntário de velho teimoso.</p>
-</blockquote>
 
 # | Checkpoint | Fala de Liliana | Resmungo de Eugene
 -- | -- | -- | --
@@ -27,29 +23,7 @@
 4 | Caverna profunda II | "A memória dos que amamos nunca morre. Eu sempre vou estar aqui." | "...Eu sei, Lily. Eu sei."
 5 | Saída da mina | "Pelos astros e pelas dificuldades, Eugene. Você já chegou lá." | "Quase lá. Quase."
 
-
 <hr>
-<h2>Conexão com o Sistema de Dois Finais</h2>
-<p>Os lírios coletados ao longo das fases não têm impacto narrativo direto nos sonhos, mas determinam o desfecho final: quem completa o buquê vê o <strong>Final Verdadeiro</strong>; quem não completa, o <strong>Final Trágico</strong>. Veja mais em [[Game-Design]].</p>
-<hr>
-
-</body>
-</html># Sonhos e Checkpoints
-
-Esta é a mecânica que conecta gameplay e narrativa. O movimento é interrompido brevemente por um sonho — e retomado com Eugene um pouco mais inteiro.
-
----
-
-## Como funciona
-
-1. Eugene ativa um checkpoint (fogueira ou sinal de descanso)
-2. **Na primeira ativação:** a tela escurece suavemente, Eugene dorme, a voz de Liliana fala uma frase, Eugene resmuga ao acordar
-3. **Nas ativações seguintes (respawn após morte):** o reposicionamento é imediato e silencioso — o sonho não se repete
-4. O jogo retoma normalmente do ponto do checkpoint
-
-> Esta regra é essencial para preservar o ritmo ágil da gameplay. Morrer repetidas vezes em uma mesma fase não força o jogador a rever o mesmo diálogo.
-
----
 
 ## Falas por Checkpoint
 
