@@ -3,24 +3,6 @@
 <!--StartFragment--><html><head></head><body><h1>Fases</h1>
 <p>O jogo possui 5 fases, representando trechos progressivos da escalada de Eugene. Cada fase segue a estrutura <strong>mostrar → misturar → desafiar</strong>, inspirada no design da Nintendo para Mario: a Parte 1 apresenta a mecânica principal, a Parte 2 mistura ou aumenta a dificuldade, e a Parte 3 traz o desafio consolidado. Plataformas estão presentes em todas as fases como mecânica base.</p>
 <hr>
-<hr>
-<h2>Fase 1 — Base da montanha</h2>
-<p><em>Tom: introdução leve. Eugene começa reclamando da subida.</em></p>
-
-Parte | Descrição
--- | --
-Parte 1 | Tutorial integrado ao gameplay no estilo Celeste: o level design ensina os controles sem texto excessivo.
-Parte 2 | Eugene se depara com uma placa bloqueando o caminho oficial. Decide seguir pela entrada da mina.
-Parte 3 | Entrada na caverna. Ambiente escurece. Desafio de plataforma sem inimigos — apresenta o tom do que virá.
-
-
-<hr>
-</body>
-</html># Fases
-
-O jogo possui 5 fases, representando trechos progressivos da escalada de Eugene. Cada fase segue a estrutura **mostrar → misturar → desafiar**, inspirada no design da Nintendo para Mario: a Parte 1 apresenta a mecânica principal, a Parte 2 mistura ou aumenta a dificuldade, e a Parte 3 traz o desafio consolidado. Plataformas estão presentes em todas as fases como mecânica base.
-
----
 
 ## Wireframe de Level Design
 
