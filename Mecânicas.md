@@ -19,24 +19,6 @@ Escalada | Agarrar e subir superfícies verticais. Possui limite de resistência
 <p>Lateral 2D com scroll automático suave seguindo o personagem. Pequenos offsets verticais antecipam plataformas acima. A tela escurece suavemente ao ativar um checkpoint pela primeira vez.</p>
 <hr>
 
-</body>
-</html># Mecânicas
-
-Todas as habilidades estão disponíveis desde o início do jogo. O level design de cada fase é responsável por apresentar, misturar e desafiar o jogador com cada mecânica progressivamente — sem texto explicativo, sem tutorial explícito.
-
----
-
-## Habilidades de Movimentação
-
-| Mecânica | Descrição |
-|---|---|
-| **Pulo simples** | Responsivo e preciso — base de toda a movimentação. |
-| **Pulo duplo** | Segundo pulo no ar para alcançar plataformas mais altas. Abre novas possibilidades de rota. |
-| **Dash** | Impulso horizontal rápido e satisfatório. **Não possui i-frames** — qualquer contato com inimigo durante o dash causa dano normalmente. |
-| **Wall jump** | Saltar entre paredes em sequência rápida. Exige timing e recompensa o domínio. |
-| **Escalada** | Agarrar e subir superfícies verticais. Possui limite de resistência: quando esgotado, Eugene começa a tremer e escorrega até cair. O feedback é visual no sprite (tremor e leve mudança de cor) — sem barra explícita no HUD. |
-
----
 
 ## Mockups das Mecânicas
 
@@ -71,8 +53,3 @@ Todas as habilidades estão disponíveis desde o início do jogo. O level design
 | Escalada | Aproximar da superfície + direcional |
 | Pausar | Esc |
 
----
-
-## Câmera
-
-Lateral 2D com scroll automático suave seguindo o personagem. Pequenos offsets verticais antecipam plataformas acima. A tela escurece suavemente ao ativar um checkpoint pela primeira vez.
