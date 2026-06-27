@@ -20,6 +20,7 @@ Como o caminho oficial está bloqueado, Eugene terá que ir por dentro — por u
 | [[Arquitetura]] | Sistemas do jogo, FSM e diagrama de dependências |
 | [[Decisões]] | Registro de decisões importantes ao longo do projeto |
 | [[Setup]] | Como clonar e rodar o projeto no Godot |
+| [[Parecer do Comitê de Avaliação]] | Status sobre a decisão dos professores |
  
 ---
  
