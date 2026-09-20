@@ -24,7 +24,7 @@ Presente no jogo apenas através das memórias, das flores e das frases que surg
  
 ## Core Loop
  
-> Explorar a fase → superar obstáculos → ativar checkpoint → Eugene dorme → ouve Liliana → resmuga ao acordar → avançar → repetir
+> Avançar pela fase superando obstáculos → ativar checkpoint → Eugene dorme → ouve Liliana → resmuga ao acordar → continuar avançando → repetir
  
 **Loops secundários:**
 - Coletar todos os lírios da fase para completar o buquê e desbloquear o Final Verdadeiro
