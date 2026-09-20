@@ -23,6 +23,19 @@ Junho/2026 | Dois finais determinados pela coleta de lírios | Dá peso real à 
 Junho/2026 | PlayerController implementado como FSM | Controle rigoroso das transições de estado; evita comportamentos indefinidos em combinações de entrada
 Junho/2026 | EndingManager como sistema isolado | Separa a lógica de desfecho do resto do jogo; facilita teste e manutenção
 Junho/2026 | Game over sem botões — retorno automático ao checkpoint | Mantém o ritmo sem interrupção desnecessária; o jogador sai do jogo apenas pelo menu de pausa
+| Julho/2026 | Sistema de trechos (sub-segmentação de fases com câmera desacoplada) | Necessário para controlar a câmera de forma estável em fases grandes, evitando problemas técnicos de zonas de câmera fixas |
+| Agosto/2026 | Pulo e dash recalculados matematicamente (altura/distância/tempo) | Maior controle e previsibilidade sobre o feel do movimento, facilitando ajustes futuros sem quebrar o level design já feito |
+| Agosto/2026 | Dash reformulado como omnidirecional, com curva de aceleração/desaceleração e preservação de momentum | Dar mais vocabulário de movimento ao jogador, aproximando do feel de referências como Celeste |
+| Agosto/2026 | Wall jump sem leitura de direção diagonal (impulso sempre fixo) | Mantém o desafio focado no timing da execução, não na precisão de ângulo |
+| Agosto/2026 | Escalada com botão dedicado, não automática por proximidade | Evita agarrar em paredes sem intenção do jogador, especialmente com o dash omnidirecional |
+| Agosto/2026 | Separação entre "pontos de respawn" (silenciosos, por trecho) e "checkpoints" (narrativos, com sonho) | Reduz a punição por erro, mantendo o ritmo ágil, sem abrir mão da estrutura narrativa dos checkpoints |
+| Agosto/2026 | Enxame de morcegos reinterpretado como sequência de fuga forçada, em vez de IA de perseguição em grupo | IA de perseguição em grupo gerava comportamento imprevisível e difícil de calibrar como desafio justo |
+| Agosto/2026 | Estalagmite causa dano em qualquer contato, mesmo presa no teto | Reforça o cuidado necessário ao se aproximar do inimigo |
+| Agosto/2026 | Plataformas ambientais definidas como flutuantes, sem cordas ou suportes visíveis | Simplifica o escopo de arte e comportamento |
+| Agosto/2026 | 1 flor por fase (5 no total), sem Álbum de Memórias no escopo atual | Álbum de Memórias representava trabalho de UI desproporcional ao prazo disponível |
+| Setembro/2026 | Reversão da decisão de "suporte apenas a teclado": adicionado suporte completo a controle | Necessidade prática visando a apresentação em demoday |
+| Setembro/2026 | Substituição da tela de game over por efeito de transição visual (íris via shader) | Mantém o ritmo do jogo sem interromper com uma tela dedicada |
+| Setembro/2026 | Fase 1 estruturada em 2 partes (não 3, como as demais fases) | Papel estritamente introdutório, sem necessidade de uma terceira parte de consolidação |
 
 
 <hr>
