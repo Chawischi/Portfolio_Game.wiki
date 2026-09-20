@@ -1,24 +1,26 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Mecânicas</h1>
-<p>Todas as habilidades estão disponíveis desde o início do jogo. O level design de cada fase é responsável por apresentar, misturar e desafiar o jogador com cada mecânica progressivamente — sem texto explicativo, sem tutorial explícito.</p>
-<hr>
-<h2>Habilidades de Movimentação</h2>
+# Mecânicas
 
-Mecânica | Descrição
--- | --
-Pulo simples | Responsivo e preciso — base de toda a movimentação.
-Pulo duplo | Segundo pulo no ar para alcançar plataformas mais altas. Abre novas possibilidades de rota.
-Dash | Impulso horizontal rápido e satisfatório. Não possui i-frames — qualquer contato com inimigo durante o dash causa dano normalmente.
-Wall jump | Saltar entre paredes em sequência rápida. Exige timing e recompensa o domínio.
-Escalada | Agarrar e subir superfícies verticais. Possui limite de resistência: quando esgotado, Eugene começa a tremer e escorrega até cair. O feedback é visual no sprite (tremor e leve mudança de cor) — sem barra explícita no HUD.
+Todas as habilidades estão disponíveis desde o início do jogo. O level design de cada fase é responsável por apresentar, misturar e desafiar o jogador com cada mecânica progressivamente — sem texto explicativo, sem tutorial explícito.
 
+---
 
-<hr>
-<h2>Câmera</h2>
-<p>Lateral 2D com scroll automático suave seguindo o personagem. Pequenos offsets verticais antecipam plataformas acima. A tela escurece suavemente ao ativar um checkpoint pela primeira vez.</p>
-<hr>
+## Habilidades de Movimentação
 
+| Mecânica | Descrição |
+|---|---|
+| Pulo simples | Responsivo e preciso — base de toda a movimentação. |
+| Pulo duplo | Segundo pulo no ar para alcançar plataformas mais altas. Abre novas possibilidades de rota. |
+| Dash | Impulso omnidirecional (8 direções), com curva de aceleração e desaceleração calculada matematicamente a partir de distância e duração desejadas, preservação parcial de momentum ao final e efeito visual de rastro. Não possui i-frames — qualquer contato com inimigo durante o dash causa dano normalmente. |
+| Wall jump | Saltar entre paredes em sequência rápida. O impulso é sempre numa diagonal fixa, para longe da parede — não lê direção do jogador, mantendo o desafio focado no timing. Exige timing e recompensa o domínio. |
+| Escalada | Agarrar e subir superfícies verticais através de um botão dedicado (não é automática por proximidade). Possui limite de resistência: quando esgotado, Eugene começa a tremer e escorrega até cair. O feedback é visual no sprite (tremor e leve mudança de cor) — sem barra explícita no HUD. |
+
+---
+
+## Câmera
+
+Lateral 2D com scroll suave, seguindo o player via câmera desacoplada. Offsets verticais antecipam plataformas acima.
+
+---
 
 ## Mockups das Mecânicas
 
@@ -42,14 +44,16 @@ Escalada | Agarrar e subir superfícies verticais. Possui limite de resistência
 
 ---
 
-## Controles — Teclado
+## Controles — Teclado e Controle
 
-| Ação | Tecla |
-|---|---|
-| Mover | A / D ou setas |
-| Pular / Pulo duplo | Espaço / W / seta cima |
-| Dash | E ou Shift + direcional |
-| Wall jump | Pulo ao encostar na parede |
-| Escalada | Aproximar da superfície + direcional |
-| Pausar | Esc |
+| Ação | Teclado | Controle |
+|---|---|---|
+| Mover | A / D ou setas | Analógico esquerdo / D-Pad |
+| Pular / Pulo duplo | Espaço | Botão A / Cross |
+| Dash | Shift | Gatilho (LT ou RT, configurável) |
+| Escalada | Ctrl (ou tecla configurável) | Gatilho (LT ou RT, configurável) |
+| Wall jump | Pulo, pressionado ao encostar na parede | Botão A / Cross, pressionado ao encostar na parede |
+| Interagir (checkpoint, placas) | E | Botão Triângulo / Y |
+| Pausar | Esc | Botão Start / Options |
 
+> **Nota:** o mapeamento exato de teclas e botões de controle ainda está sujeito a ajustes finais antes da entrega. O sistema de remapeamento permite qualquer configuração personalizada em ambos os dispositivos.
