@@ -32,7 +32,7 @@ Como o caminho oficial está bloqueado, Eugene terá que ir por dentro — por u
 | **Engine** | Godot 4.x |
 | **Linguagem** | GDScript |
 | **Plataformas** | PC (Windows) · Web (itch.io) |
-| **Controles** | Teclado |
-| **Status** | Prototipagem |
+| **Controles** | Teclado e Controle |
+| **Status** | Prototipagem Avançada |
 | **Repositório** | [github.com/Chawischi/Portfolio_Game](https://github.com/Chawischi/Portfolio_Game) |
  
