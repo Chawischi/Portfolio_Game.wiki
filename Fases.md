@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Fases</h1>
-<p>O jogo possui 5 fases, representando trechos progressivos da escalada de Eugene. Cada fase segue a estrutura <strong>mostrar → misturar → desafiar</strong>, inspirada no design da Nintendo para Mario: a Parte 1 apresenta a mecânica principal, a Parte 2 mistura ou aumenta a dificuldade, e a Parte 3 traz o desafio consolidado. Plataformas estão presentes em todas as fases como mecânica base.</p>
+<p>O jogo possui 5 fases, representando trechos progressivos da escalada de Eugene. Cada fase segue a estrutura <strong>mostrar → misturar → desafiar</strong>, inspirada no design da Nintendo para Mario: a Parte 1 apresenta a mecânica principal, a Parte 2 mistura ou aumenta a dificuldade, e a Parte 3 traz o desafio consolidado. Plataformas flutuantes (sem cordas ou suportes visíveis) estão presentes nas fases 2, 3, 4 e 5..</p>
 <hr>
 
 ## Wireframe de Level Design
@@ -27,7 +27,6 @@
 |---|---|
 | Parte 1 | Tutorial integrado ao gameplay no estilo Celeste: o level design ensina os controles sem texto excessivo. |
 | Parte 2 | Eugene se depara com uma placa bloqueando o caminho oficial. Decide seguir pela entrada da mina. |
-| Parte 3 | Entrada na caverna. Ambiente escurece. Desafio de plataforma sem inimigos — apresenta o tom do que virá. |
 
 ---
 
@@ -38,18 +37,18 @@
 |---|---|
 | Parte 1 | Plataformas e morcegos simples. Apresenta o inimigo e seu padrão de patrulha. |
 | Parte 2 | Plataformas e mais morcegos. Volume aumenta e posicionamentos ficam desafiadores. |
-| Parte 3 | Plataformas e enxame de morcegos. Desafio consolidado do inimigo principal da fase. |
+| Parte 3 | Plataformas e morcegos em maior densidade, consolidando o desafio do inimigo principal da fase. |
 
 ---
 
 ## Fase 3 — Caverna profunda
-*Tom: o humor diminui. As memórias ficam mais pesadas.*
+*Tom: o humor diminui. As memórias ficam mais pesadas. Estrutura diferenciada: a fase é majoritariamente composta por uma sequência de fuga (run), na qual o jogador precisa avançar continuamente sob pressão de tempo, fugindo de um enxame que preenche a tela atrás dele.*
 
 | Parte | Descrição |
 |---|---|
-| Parte 1 | Plataformas e estalagmites. Apresenta o obstáculo e seu comportamento de vibração e queda. |
-| Parte 2 | Plataformas e mais estalagmites em combinações mais complexas. |
-| Parte 3 | Tudo junto: morcegos, estalagmites e uma grande subida vertical em túnel estilo poço de elevador, com plataformas flutuantes penduradas em cordas. Conecta visualmente com a Fase 4. |
+| Parte 1 | Introdução às estalagmites, em ritmo calmo, ensinando a mecânica antes da pressão da fuga começar. |
+| Parte 2 | Uma armadilha narrativa desencadeia o início da perseguição: o enxame surge, forçando o início do run. |
+| Parte 3 | Sequência de fuga contínua, combinando obstáculos de plataforma e estalagmites com a pressão constante do enxame avançando. |
 
 ---
 
