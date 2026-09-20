@@ -1,71 +1,83 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Setup — Como rodar o projeto</h1>
-<hr>
-<h2>Requisitos</h2>
-<ul>
-<li><a href="https://godotengine.org/download">Godot 4.x</a> (versão estável mais recente)</li>
-<li>Git instalado</li>
-<li>Sistema operacional: Windows 10 ou superior</li>
-</ul>
-<hr>
-<h2>1. Clonar o repositório</h2>
-<pre><code class="language-bash">git clone https://github.com/Chawischi/Portfolio_Game.git
+# Setup — Como rodar o projeto
+
+---
+
+## Requisitos
+
+- [Godot 4.x](https://godotengine.org/download) (versão estável mais recente)
+- Git instalado
+- Sistema operacional: Windows 10 ou superior
+- Controle (Xbox/PlayStation) — opcional, o jogo também é totalmente jogável no teclado
+
+---
+
+## 1. Clonar o repositório
+
+```bash
+git clone https://github.com/Chawischi/Portfolio_Game.git
 cd Portfolio_Game
-</code></pre>
-<hr>
-<h2>2. Abrir no Godot</h2>
-<ol>
-<li>Abra o <strong>Godot 4</strong></li>
-<li>Na tela de projetos, clique em <strong>Import</strong></li>
-<li>Navegue até a pasta <code>Portfolio_Game/</code> que você clonou</li>
-<li>Selecione o arquivo <code>project.godot</code></li>
-<li>Clique em <strong>Import &amp; Edit</strong></li>
-</ol>
-<hr>
-<h2>3. Rodar o projeto</h2>
-<ul>
-<li>Pressione <strong>F5</strong> ou clique no botão <strong>▶ Play</strong> no canto superior direito</li>
-<li>A cena principal será carregada automaticamente</li>
-</ul>
-<hr>
-<h2>4. Controles</h2>
+```
 
-Ação | Tecla
--- | --
-Mover | A / D ou setas
-Pular / Pulo duplo | Espaço / W / seta cima
-Dash | E ou Shift + direcional
-Wall jump | Pulo ao encostar na parede
-Escalada | Aproximar da superfície + direcional
-Pausar | Esc
+---
 
+## 2. Abrir no Godot
 
-<hr>
-<h2>Estrutura de pastas</h2>
-<pre><code>Portfolio_Game/
+1. Abra o **Godot 4**
+2. Na tela de projetos, clique em **Import**
+3. Navegue até a pasta `Portfolio_Game/` que você clonou
+4. Selecione o arquivo `project.godot`
+5. Clique em **Import & Edit**
+
+---
+
+## 3. Rodar o projeto
+
+- Pressione **F5** ou clique no botão **▶ Play** no canto superior direito
+- A cena principal (Menu Principal) será carregada automaticamente
+
+---
+
+## 4. Controles — Teclado e Controle
+
+| Ação | Teclado | Controle |
+|---|---|---|
+| Mover | A / D ou setas | Analógico esquerdo / D-Pad |
+| Pular / Pulo duplo | Espaço | Botão A / Cross |
+| Dash | Shift | Gatilho (LT ou RT, configurável) |
+| Escalada | Ctrl (ou tecla configurável) | Gatilho (LT ou RT, configurável) |
+| Wall jump | Pulo, pressionado ao encostar na parede | Botão A / Cross, pressionado ao encostar na parede |
+| Interagir (checkpoint, placas) | E | Botão Triângulo / Y |
+| Pausar | Esc | Botão Start / Options |
+
+> Todos os controles são remapeáveis pela tela de Opções, tanto no teclado quanto no controle.
+
+---
+
+## Estrutura de pastas
+```
+Portfolio_Game/
 ├── Docs/          → GDD, mockups, wireframes e diagramas
 ├── Scenes/        → cenas do Godot (.tscn)
 ├── Scripts/       → scripts GDScript (.gd)
 ├── Sprites/       → assets visuais (pixel art)
-├── Audio/         → músicas e efeitos sonoros
+├── Audio/         → músicas e efeitos sonoros (sistema ainda não implementado)
+├── Fonts/         → fonte pixel art customizada
 └── project.godot  → arquivo de projeto do Godot
-</code></pre>
-<hr>
-<h2>Build Web (itch.io)</h2>
-<p>Para exportar como WebGL:</p>
-<ol>
-<li>No Godot, vá em <strong>Project → Export</strong></li>
-<li>Selecione o preset <strong>Web</strong></li>
-<li>Clique em <strong>Export Project</strong></li>
-<li>Faça o upload da pasta gerada no <a href="https://itch.io/">itch.io</a></li>
-</ol>
-<blockquote>
-<p>O link da build jogável será adicionado aqui quando disponível.</p>
-</blockquote>
-<hr>
-</body>
-</html>
+```
+
+
+---
+
+## Build Web (itch.io)
+
+Para exportar como WebGL:
+
+1. No Godot, vá em **Project → Export**
+2. Selecione o preset **Web**
+3. Clique em **Export Project**
+4. Faça o upload da pasta gerada no [itch.io](https://itch.io/)
+
+> O link da build jogável será adicionado aqui quando disponível.
 
 ---
 
@@ -79,5 +91,13 @@ As configurações abaixo já estão definidas no `project.godot` e não precisa
 | Filtro de textura | Nearest |
 | Stretch Mode | viewport |
 | Stretch Aspect | keep |
-| Snap 2D Transforms | Ativo |
+| Snap 2D Transforms | **Desativado** |
 | Snap 2D Vertices | Ativo |
+
+> **Nota:** Snap 2D Transforms foi desativado deliberadamente para corrigir um tremor visual no sprite do player durante movimentos contínuos (Run, Wall Slide), causado por conflito com a física fracionária. Snap 2D Vertices permanece ativo, preservando a nitidez de tiles e formas geométricas.
+
+---
+
+## Nota importante ao criar novos TileMapLayers
+
+Ao configurar a colisão de um novo `TileMapLayer` (paredes escaláveis, principalmente), ajuste o campo **Physics Quadrant Size** (Inspector → Physics) para um valor alto (ex: `999`), em vez do padrão (`16`). O valor padrão cria fronteiras internas de colisão a cada 128px, causando travamentos aleatórios durante escalada contínua.
