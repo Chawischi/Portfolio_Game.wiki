@@ -101,4 +101,4 @@ As configurações abaixo já estão definidas no `project.godot` e não precisa
 
 ## Nota importante ao criar novos TileMapLayers
 
-Ao configurar a colisão de um novo `TileMapLayer` (paredes escaláveis, principalmente), ajuste o campo **Physics Quadrant Size** (Inspector → Physics) para um valor alto (ex: `999`), em vez do padrão (`16`). O valor padrão cria fronteiras internas de colisão a cada 128px, causando travamentos aleatórios durante escalada contínua.
+Ao configurar a colisão de um novo `TileMapLayer` (paredes escaláveis, principalmente), ajuste o campo **Physics Quadrant Size** (Inspector → Physics) para um valor alto (ex: `999`), em vez do padrão (`16`).
