@@ -17,12 +17,15 @@
 - O **dash não possui i-frames** — qualquer contato com inimigo durante o dash causa dano normalmente.
 - **Stomp** (pular em cima) funciona apenas em morcegos isolados, nunca no enxame.
 - A estalagmite causa dano em qualquer contato, esteja ela presa no teto ou caindo — não há momento seguro para tocá-la.
+- Os **espinhos** também causam dano em qualquer contato.
 
 ---
 
 ## Obstáculos Ambientais
 
 - Abismos entre plataformas
+- **Espinhos** (todas as fases): o contato causa dano e reposiciona o jogador no ponto de respawn do trecho, com um leve empurrão para cima
+- **Plataformas que desmoronam** (fases 4 e 5): se desfazem pouco depois de o jogador pisar e voltam a aparecer depois de um tempo, exigindo que o jogador não pare sobre elas
 - Plataformas flutuantes (sem cordas ou suportes visíveis), presentes nas fases 2, 3, 4 e 5
 - Trechos de parede para wall jump obrigatório
 
