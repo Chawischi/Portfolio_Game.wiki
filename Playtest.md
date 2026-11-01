@@ -70,7 +70,7 @@ O tema mais citado foi a dificuldade: 6 de 10 testers apontaram mortes repetidas
 **Onde os jogadores travaram**
 
 - **Mortes repetidas e dificuldade** (6 de 10): "Quando morri mais de 20 vezes no mesmo lugar"
-- **Fase 2 como ponto difícil** (3 de 10)
+- **Fase 2 apontada como difícil** (3 de 10)
 - **Dash confuso em alguns pontos** (1 de 10): "Fiquei um pouco confuso na parte de usar o dash em certos pontos, mas depois peguei o ritmo"
 
 ---
@@ -82,7 +82,7 @@ Gravidade: **impede** (não dá para continuar jogando), **atrapalha** (dá para
 | # | Problema | Quantos relataram | Gravidade |
 |---|---|---|---|
 | P1 | Frustração por morrer muitas vezes no mesmo ponto (espinhos, última fase) | 6 de 10 | atrapalha |
-| P2 | Fase 2 é um pico de dificuldade, sobretudo para quem não conhece o gênero | 3 de 10 | atrapalha |
+| P2 | Fase 2 apontada como difícil (o autor a considera uma fase fácil); um tester atribuiu a dificuldade a não estar acostumado com o gênero | 3 de 10 | atrapalha |
 | P3 | Dash confuso em alguns pontos | 1 de 10 | detalhe |
 | P4 | Agarrar na parede pede revisão | 1 de 10 | detalhe |
 | P5 | Sensação de leve atraso nos controles ("talvez tenha sido apenas impressão") | 1 de 10 | detalhe |
@@ -99,8 +99,7 @@ Os controles tiveram mediana 5 e 9 de 10 notas 4 ou 5, o que indica que as morte
 | Problema | Melhoria | Status |
 |---|---|---|
 | P4 | Nova detecção de parede com tempo de tolerância para o pulo, encaixe do Eugene na parede ao deslizar e escalar, e ajuste do sprite por lado | ✅ Implementada |
-| P1 e P2 | Design do Trecho 2 do Level 2 refeito para melhorar o fluxo de jogo | ✅ Implementada |
-| P1 e P2 | Revisão da posição dos checkpoints nas fases mais difíceis (Fase 2 e última fase) | 🔶 Planejada até a entrega final (30/11/2026) |
+| Fluxo do Trecho 2 do Level 2 | Design do trecho refeito para melhorar o fluxo de jogo | ✅ Implementada |
 
 **O que não será feito**
 
