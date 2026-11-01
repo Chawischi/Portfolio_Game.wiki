@@ -34,7 +34,7 @@ Lateral 2D com scroll suave, seguindo o player via câmera desacoplada. Offsets 
 ![Mockup de Mecânica de pulo duplo](https://github.com/user-attachments/assets/026e3c85-4339-4ea3-96d2-3867a73ee955)
 
 ### Dash
-![Mockup de Mecânica de dash](https://github.com/user-attachments/assets/d8fffd32-e05a-472c-9430-762663d4359f)
+![Mockup de Mecânica de dash](https://github.com/user-attachments/assets/898c44f8-23b4-45ca-8bcd-c30578b43328)
 
 ### Escalar
 ![Mockup de Mecânica de escalar](https://github.com/user-attachments/assets/6dd31a5c-7f5b-4193-8075-3d343bfa5471)
@@ -49,6 +49,7 @@ Lateral 2D com scroll suave, seguindo o player via câmera desacoplada. Offsets 
 | Ação | Teclado | Controle |
 |---|---|---|
 | Mover | A / D ou setas | Analógico esquerdo / D-Pad |
+| Mover para cima/baixo (escalada e direção do dash) | W / S | Analógico esquerdo |
 | Pular / Pulo duplo | Espaço | Botão A / Cross |
 | Dash | Shift | Gatilho (LT ou RT, configurável) |
 | Escalada | Ctrl (ou tecla configurável) | Gatilho (LT ou RT, configurável) |
@@ -56,4 +57,4 @@ Lateral 2D com scroll suave, seguindo o player via câmera desacoplada. Offsets 
 | Interagir (checkpoint, placas) | E | Botão Triângulo / Y |
 | Pausar | Esc | Botão Start / Options |
 
-> **Nota:** o mapeamento exato de teclas e botões de controle ainda está sujeito a ajustes finais antes da entrega. O sistema de remapeamento permite qualquer configuração personalizada em ambos os dispositivos.
+> **Nota:** todas as ações podem ser remapeadas em Opções → Controles, tanto no teclado quanto no controle.
