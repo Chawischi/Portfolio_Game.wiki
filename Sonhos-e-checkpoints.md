@@ -13,7 +13,7 @@ Esta é a mecânica que conecta gameplay e narrativa. O movimento é interrompid
 
 > Esta regra é essencial para preservar o ritmo ágil da gameplay. Morrer repetidas vezes não força o jogador a rever o mesmo diálogo.
 
-> **Nota de esclarecimento:** morte por queda ou contato com hazard/inimigo reposiciona o jogador no ponto de respawn mais próximo dentro do trecho atual (silencioso, sem qualquer narrativa) — não necessariamente no último checkpoint/acampamento ativado. Veja mais em [[Inimigos]]. Os checkpoints narrativos descritos aqui representam pontos de descanso mais espaçados, associados à progressão da história.
+> **Nota de esclarecimento:** morte por queda ou contato com hazard/inimigo reposiciona o jogador no ponto de respawn mais próximo dentro do trecho atual (silencioso, sem qualquer narrativa) — não necessariamente no último checkpoint/acampamento ativado. Veja mais em [[Inimigos]]. Os checkpoints narrativos descritos aqui representam pontos de descanso mais espaçados, associados à progressão da história e ao sistema de salvamento: ao ativar um checkpoint o progresso é gravado, e o botão **Continuar** do menu retoma o jogo a partir do último checkpoint ativado.
 
 ---
 
@@ -35,8 +35,6 @@ Esta é a mecânica que conecta gameplay e narrativa. O movimento é interrompid
 
 | Momento | Frase |
 |---|---|
-| Ao iniciar a jornada | *"A última escalada prometida."* |
-| Durante a escalada | *"Por você minha querida, qualquer coisa."* |
 | Ao chegar ao topo *(Final Verdadeiro)* | *"Pronto, Lily. Como prometido."* |
 | Ao cair no cume *(Final Trágico)* | *[Sem fala — Eugene cai em silêncio]* |
 
