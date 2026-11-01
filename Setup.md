@@ -4,9 +4,9 @@
 
 ## Requisitos
 
-- [Godot 4.x](https://godotengine.org/download) (versão estável mais recente)
+- [Godot 4.6.1](https://godotengine.org/download) (a versão usada no projeto)
 - Git instalado
-- Sistema operacional: Windows 10 ou superior
+- Sistema operacional: Windows 10 ou superior, ou Linux
 - Controle (Xbox/PlayStation) — opcional, o jogo também é totalmente jogável no teclado
 
 ---
@@ -42,6 +42,7 @@ cd Portfolio_Game
 | Ação | Teclado | Controle |
 |---|---|---|
 | Mover | A / D ou setas | Analógico esquerdo / D-Pad |
+| Mover para cima/baixo (escalada e direção do dash) | W / S | Analógico esquerdo |
 | Pular / Pulo duplo | Espaço | Botão A / Cross |
 | Dash | Shift | Gatilho (LT ou RT, configurável) |
 | Escalada | Ctrl (ou tecla configurável) | Gatilho (LT ou RT, configurável) |
@@ -54,28 +55,28 @@ cd Portfolio_Game
 ---
 
 ## Estrutura de pastas
+
 ```
 Portfolio_Game/
 ├── Docs/          → GDD, mockups, wireframes e diagramas
 ├── Scenes/        → cenas do Godot (.tscn)
 ├── Scripts/       → scripts GDScript (.gd)
 ├── Sprites/       → assets visuais (pixel art)
-├── Audio/         → músicas e efeitos sonoros (sistema ainda não implementado)
+├── Audio/         → músicas e efeitos sonoros
 ├── Fonts/         → fonte pixel art customizada
 └── project.godot  → arquivo de projeto do Godot
 ```
 
-
 ---
 
-## Build Web (itch.io)
+## Exportar o jogo (Windows e Linux)
 
-Para exportar como WebGL:
+Para gerar as builds distribuídas no itch.io:
 
 1. No Godot, vá em **Project → Export**
-2. Selecione o preset **Web**
+2. Selecione o preset **Windows Desktop** ou **Linux**
 3. Clique em **Export Project**
-4. Faça o upload da pasta gerada no [itch.io](https://itch.io/)
+4. Faça o upload do arquivo gerado no [itch.io](https://itch.io/)
 
 > O link da build jogável será adicionado aqui quando disponível.
 
