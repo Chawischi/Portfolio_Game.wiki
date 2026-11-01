@@ -20,6 +20,7 @@ Presente no jogo apenas através das memórias, das flores e das frases que surg
  
 - Nome de origem latina (*lilium*) — significa lírio, a flor central do jogo
 - Apaixonada por história e literatura, o que justifica as citações que ela deixou na vida de Eugene
+ 
 ---
  
 ## Core Loop
@@ -29,6 +30,7 @@ Presente no jogo apenas através das memórias, das flores e das frases que surg
 **Loops secundários:**
 - Coletar todos os lírios da fase para completar o buquê e desbloquear o Final Verdadeiro
 - Dominar o encadeamento das habilidades de movimentação
+ 
 ---
  
 ## Sistema de Dois Finais
@@ -50,6 +52,7 @@ O desfecho do jogo é determinado pela coleta dos lírios ao longo das fases:
 - **Leveza como veículo da emoção** — assuntos sérios embalados com superfície leve (tática Disney). O impacto emocional é maior quando o jogador é pego de surpresa.
 - **Progressão orgânica** — cada fase ensina, mistura e desafia pelo level design, não por texto.
 - **Contemplação e descoberta** — o ambiente recompensa quem explora.
+ 
 ---
  
 ## Referências
@@ -80,9 +83,10 @@ A paleta muda conforme Eugene avança pela montanha, reforçando o tom narrativo
  
 ### Fluxo de Telas
  
-![menu_flow](https://github.com/user-attachments/assets/260b08ea-f710-410a-8623-0306814205b1)
+![menu_flow](https://github.com/user-attachments/assets/a3267136-496e-418f-b9bf-3ed0e5b1e834)
+ 
+*Não existe tela de Game Over: ao morrer, Eugene reaparece no último checkpoint após a transição de íris.*
  
 ### Wireframes de Menus e HUD
  
-![wireframe](https://github.com/user-attachments/assets/0f26a289-6896-4fc0-b050-fc4cba5ee644)
- 
+![wireframe](https://github.com/user-attachments/assets/8058860f-bcec-474a-8319-a1207d31644a)
