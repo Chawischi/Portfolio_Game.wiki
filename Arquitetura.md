@@ -8,21 +8,22 @@ O projeto é estruturado em **Godot 4** com **GDScript**, seguindo separação d
 
 | Sistema | Tipo | Responsabilidades |
 |---|---|---|
-| GameManager | Autoload | Estado global do jogo, transições de fase, progresso do jogador, contagem de flores coletadas, checkpoints ativados |
-| PlayerController | Script (FSM) | Input, física e animações de Eugene. Implementado como Máquina de Estados Finitos (FSM) para controle rigoroso das transições de estado |
-| Sistema de Trechos | Scripts (Orquestrador + Trigger) | Divide cada fase em sub-segmentos (trechos), instanciados e destruídos dinamicamente conforme o jogador avança/retrocede |
-| CameraController | Script | Câmera 2D desacoplada do player, com limites e offset configuráveis por trecho |
-| EnemyBase | Script (base) | Classe base para inimigos. Morcego herda desta classe |
-| Sistema de Enxame | Script | Controla a sequência de fuga forçada (Fases 3 e 5), avançando continuamente e detectando contato com o jogador |
-| Sistema de Checkpoint | Script (por instância) | Detecção de proximidade, interação, ativação de sonho na primeira vez, bloqueio/desbloqueio de controle |
-| DreamOverlay | Autoload | Sequência visual e textual do sonho no checkpoint (fade de tela, texto com efeito de digitação) |
-| DialogManager | Autoload | Sistema de diálogo genérico com efeito de digitação, reutilizado em placas informativas e em eventos narrativos pontuais |
-| Sistema de Hazards | Script (genérico, via grupos) | Detecção padronizada de dano por contato, reutilizável em qualquer objeto do cenário |
-| FlowerSystem | Script + GameManager | Coleta de flores (uma por fase), contagem centralizada, exibição no HUD |
-| EndingManager | *(pendente)* | Verificação do buquê completo ao atingir o cume e disparo do final correto (Verdadeiro ou Trágico) |
-| TransitionEffect | Autoload | Efeito visual de transição (íris via shader), usado em respawn, troca de trecho, troca de fase e abertura do jogo |
-| UIManager | Scripts distintos (MainMenu, PauseMenu, OptionsMenu, HUD) | HUD, menus, opções (incluindo remapeamento de controles), pausa |
-| AudioManager | *(pendente)* | Reprodução e mistura de músicas e efeitos sonoros |
+| GameManager | Autoload | Estado global: flores coletadas, checkpoints ativados, contador de mortes e controle do final |
+| SaveManager | Autoload | Grava e carrega o progresso em arquivo JSON local (`user://save_game.json`); habilita o botão Continuar |
+| SettingsManager | Autoload | Guarda e aplica as opções (áudio, vídeo, contador de mortes e remapeamento de controles) em `user://settings.cfg` |
+| AudioManager | Autoload | Reprodução e mistura de músicas e efeitos sonoros |
+| TransitionEffect | Autoload | Efeito visual de transição (íris via shader), usado em respawn, troca de trecho e abertura do jogo |
+| DialogManager e DreamOverlay | Autoloads | Diálogo com efeito de digitação (placas e eventos pontuais) e sequência visual e textual do sonho no checkpoint |
+| Menus e HUD | Autoloads | Menu principal, pausa e opções (com remapeamento de controles); HUD com flores e contador de mortes |
+| PlayerController | Script (FSM) | Input, física e animações de Eugene, como Máquina de Estados Finitos (FSM) para controle rigoroso das transições de estado |
+| TrechoOrquestrador | Script | Divide cada fase em trechos, instanciados e destruídos dinamicamente; define respawn e limites de cada trecho |
+| CameraController | Script | Câmera 2D desacoplada do player, com limites e offset por trecho, e perseguição durante a fuga do enxame |
+| SwarmThreat | Script | Controla a sequência de fuga (Fases 3 e 5): o enxame avança continuamente e causa dano ao contato |
+| Checkpoint | Script (por instância) | Detecção de proximidade, interação, sonho na primeira ativação, bloqueio de controle e gravação do progresso |
+| Flower e zona segura | Scripts | Coleta de flores e zona onde a flor fica protegida; contagem centralizada no GameManager |
+| Final do jogo | Scripts | Cena do cume (Final Verdadeiro ou Trágico conforme as flores), tela de final com estatísticas e créditos |
+| EnemyBase | Script (base) | Classe base para inimigos. O morcego herda desta classe |
+| Hazards | Script (via grupo `"hazard"`) | Dano padronizado por contato (espinhos e outros perigos), reutilizável em qualquer objeto do cenário |
 
 ---
 
@@ -37,18 +38,18 @@ O PlayerController (e o Morcego) são implementados como Máquina de Estados Fin
 Usado extensivamente no projeto: `DialogManager` e `DreamOverlay` emitem sinais de conclusão (`conversation_finished`, por exemplo) que outros sistemas aguardam (`await`) antes de continuar sua própria lógica. Checkpoints e flores comunicam eventos ao `GameManager` e ao HUD sem acoplamento direto — nenhum deles precisa conhecer os detalhes internos uns dos outros.
 
 ### Singleton — Autoloads
-`GameManager`, `DialogManager`, `DreamOverlay`, `TransitionEffect`, `HUD`, `PauseMenu` e `OptionsMenu` são registrados como Autoloads no Godot, tornando-os acessíveis globalmente de qualquer cena sem necessidade de referência explícita.
+`GameManager`, `SaveManager`, `SettingsManager`, `AudioManager`, `DialogManager`, `DreamOverlay`, `TransitionEffect`, `HUD` e os menus são registrados como Autoloads no Godot, tornando-os acessíveis globalmente de qualquer cena sem necessidade de referência explícita.
 
 ### Reutilização via Grupos
-O Sistema de Hazards utiliza grupos do Godot (`"hazard"`) para permitir que qualquer objeto do cenário cause dano de forma padronizada, sem precisar herdar de uma classe específica — basta adicionar o objeto ao grupo certo.
+O sistema de Hazards utiliza grupos do Godot (`"hazard"`) para permitir que qualquer objeto do cenário cause dano de forma padronizada, sem precisar herdar de uma classe específica — basta adicionar o objeto ao grupo certo.
 
 ---
 
 ## Diagrama de Dependências
 
-![arch_diagram](https://github.com/user-attachments/assets/bc3e8a24-9bef-405b-b66f-2c35371de0ac)
+![arquitetura_one_last_climb](https://github.com/user-attachments/assets/0bd533b6-fcc8-4d69-943c-5c1e8bb1ddea)
 
-*Linha sólida = chamada direta. Linha tracejada = signal (Observer do Godot).*
+*Seta = chamada direta (principais dependências). GameManager e AudioManager são usados por quase todos os sistemas; as setas deles foram omitidas para clareza.*
 
 ---
 
@@ -56,9 +57,9 @@ O Sistema de Hazards utiliza grupos do Godot (`"hazard"`) para permitir que qual
 
 | Categoria | Ferramenta |
 |---|---|
-| Engine | Godot 4.x |
+| Engine | Godot 4.6.1 |
 | Linguagem | GDScript |
 | Versionamento | Git + GitHub |
 | Arte / Sprites | Aseprite (pixel art) |
 | Áudio | Audacity / assets livres de royalties |
-| Build Web | Exportação WebGL do Godot → itch.io |
+| Distribuição | Exportação do Godot para Windows e Linux → itch.io |
