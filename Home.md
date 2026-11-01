@@ -29,10 +29,9 @@ Como o caminho oficial está bloqueado, Eugene terá que ir por dentro — por u
 | Campo | Info |
 |---|---|
 | **Aluno** | Felipe da Silva Chawischi |
-| **Engine** | Godot 4.x |
+| **Engine** | Godot 4.6.1 |
 | **Linguagem** | GDScript |
-| **Plataformas** | PC (Windows) · Web (itch.io) |
+| **Plataformas** | PC (Windows e Linux) · download via itch.io |
 | **Controles** | Teclado e Controle |
-| **Status** | Prototipagem Avançada |
+| **Status** | Versão final (v1.0.0-beta) |
 | **Repositório** | [github.com/Chawischi/Portfolio_Game](https://github.com/Chawischi/Portfolio_Game) |
- 
