@@ -43,6 +43,7 @@ Novembro/2026 | Sem modo fácil ou assistido; sem mecânica nova para originalid
 Novembro/2026 | Distribuição para Windows e Linux (sem build Web) | Foco em duas builds nativas testadas, publicadas no itch.io
 Novembro/2026 | Botão B do controle reservado para voltar e cancelar, sem poder ser remapeado | Mantém o B como botão de voltar dos menus; remapeá-lo exigiria tratar o cancelar de outro jeito durante o remapeamento
 Novembro/2026 | Dash no analógico com faixa de ângulo maior para a diagonal | Nos testes com controle, a diagonal saía reta com frequência
+Novembro/2026 | Enxame de morcegos removido da Fase 5 (o enxame existe apenas na Fase 3) | A Fase 5 termina direto na cena final, sem o susto do enxame
 
 
 <hr></body></html><!--EndFragment-->
