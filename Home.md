@@ -63,5 +63,5 @@ Como o caminho oficial está bloqueado, Eugene terá que ir por dentro — por u
 | **Plataformas** | PC (Windows e Linux) · download via itch.io |
 | **Controles** | Teclado e Controle |
 | **Jogar** | [[f3lic.itch.io/one-last-climb](https://f3lic.itch.io/one-last-climb)](https://f3lic.itch.io/one-last-climb) |
-| **Status** | Versão final (v1.0.0) |
+| **Status** | Versão final (v1.0.1) |
 | **Repositório** | [[github.com/Chawischi/Portfolio_Game](https://github.com/Chawischi/Portfolio_Game)](https://github.com/Chawischi/Portfolio_Game) |
